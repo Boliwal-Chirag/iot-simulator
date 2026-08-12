@@ -1,0 +1,7 @@
+public enum AttackMode {
+    NORMAL,
+    VOLUMETRIC_DDOS,
+    DATA_EXFILTRATION,
+    SPOOFED_SENSOR,
+    MALFORMED_DATA
+}
